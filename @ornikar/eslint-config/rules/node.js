@@ -31,7 +31,7 @@ module.exports = {
     {
       files: ['scripts/**'],
       rules: {
-        'n/shebang': 'off',
+        'n/hashbang': 'off',
       },
     },
   ],
