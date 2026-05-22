@@ -2,6 +2,6 @@
   "root": true,
   "extends": ["../index.js"],
   "parserOptions": {
-    "project": "./@ornikar/eslint-config-typescript/tests/tsconfig.json"
+    "project": true
   }
 }
