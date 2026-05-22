@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## <small>22.7.2 (2026-05-22)</small>
+
+* feat(deps): update typescript-eslint monorepo to v8 (major) (#780) ([7b982e9](https://github.com/ornikar/eslint-configs/commit/7b982e9)), closes [#780](https://github.com/ornikar/eslint-configs/issues/780)
+
+
+
+
+
 ## <small>22.7.1 (2026-05-15)</small>
 
 * feat(deps): update dependency eslint-config-prettier to v10 (#805) ([3aaf434](https://github.com/ornikar/eslint-configs/commit/3aaf434)), closes [#805](https://github.com/ornikar/eslint-configs/issues/805)
