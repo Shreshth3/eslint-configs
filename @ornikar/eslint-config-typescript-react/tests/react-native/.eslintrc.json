@@ -2,7 +2,7 @@
   "root": true,
   "extends": ["../../react-native.js"],
   "parserOptions": {
-    "project": true,
+    "projectService": true,
     "createDefaultProgram": true
   },
   "rules": {
