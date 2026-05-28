@@ -14,45 +14,19 @@ Also see:
 ## react
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-typescript-react`
-2. In your `eslint.config.js`:
-
-```js
-const tsReactConfig = require('@ornikar/eslint-config-typescript-react');
-
-module.exports = [...tsReactConfig];
-```
+2. Add `"extends": ["@ornikar/eslint-config-typescript-react"]` to your eslint config
 
 ## react-native
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-typescript-react`
-2. In your `eslint.config.js`:
-
-```js
-const tsReactNative = require('@ornikar/eslint-config-typescript-react/react-native');
-
-module.exports = [...tsReactNative];
-```
+2. Add `"extends": ["@ornikar/eslint-config-typescript-react/react-native"]` to your eslint config
 
 # with graphql
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-typescript-react`
-2. In your `eslint.config.js`:
-
-```js
-const tsReactConfig = require('@ornikar/eslint-config-typescript-react');
-const tsReactGraphql = require('@ornikar/eslint-config-typescript-react/graphql');
-
-module.exports = [...tsReactConfig, ...tsReactGraphql];
-```
+2. Add `"extends": ["@ornikar/eslint-config-typescript-react","@ornikar/eslint-config-typescript-react/graphql"]` to your eslint config
 
 # with formatjs
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-typescript-react @ornikar/eslint-config-formatjs`
-2. In your `eslint.config.js`:
-
-```js
-const tsReactConfig = require('@ornikar/eslint-config-typescript-react');
-const formatjsConfig = require('@ornikar/eslint-config-formatjs');
-
-module.exports = [...tsReactConfig, ...formatjsConfig];
-```
+2. Add `"extends": ["@ornikar/eslint-config-typescript-react","@ornikar/eslint-config-formatjs"]` to your eslint config

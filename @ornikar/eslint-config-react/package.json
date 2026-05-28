@@ -16,9 +16,6 @@
     "access": "public"
   },
   "dependencies": {
-    "@eslint/eslintrc": "^3.3.5",
-    "@ornikar/eslint-config": "22.7.4",
-    "@ornikar/eslint-config-babel": "22.7.4",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
@@ -28,8 +25,7 @@
     "eslint-plugin-testing-library": "^7.0.0"
   },
   "peerDependencies": {
-    "eslint": "^8.57.1 || ^9.0.0",
-    "prettier": "^2.2.1"
+    "eslint": "^8.57.1 || ^9.0.0"
   },
   "devDependencies": {
     "eslint": "9.39.4",
@@ -40,6 +36,6 @@
     "react": "19.2.6"
   },
   "scripts": {
-    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-react"
+    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-react"
   }
 }

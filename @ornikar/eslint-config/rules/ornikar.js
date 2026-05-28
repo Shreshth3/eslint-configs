@@ -1,10 +1,6 @@
 'use strict';
 
-const ornikarPlugin = require('@ornikar/eslint-plugin-ornikar');
-
-module.exports = [
-  {
-    plugins: { '@ornikar/ornikar': ornikarPlugin },
-    rules: ornikarPlugin.configs.recommended.rules,
-  },
-];
+module.exports = {
+  plugins: ['@ornikar/ornikar'],
+  extends: ['plugin:@ornikar/ornikar/recommended'],
+};

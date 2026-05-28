@@ -1,5 +1,5 @@
 'use strict';
 
-const formatjsConfig = require('./plugins/formatjs');
-
-module.exports = [...formatjsConfig];
+module.exports = {
+  extends: ['./plugins/formatjs'].map(require.resolve),
+};

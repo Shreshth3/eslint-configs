@@ -1,0 +1,11 @@
+{
+  "root": true,
+  "extends": ["../../react-native.js"],
+  "parserOptions": {
+    "projectService": true,
+    "createDefaultProgram": true
+  },
+  "rules": {
+    "import/no-extraneous-dependencies": "off"
+  }
+}

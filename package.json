@@ -4,7 +4,8 @@
   "repository": "ornikar/eslint-configs",
   "scripts": {
     "lint": "yarn run lint:prettier && yarn run lint:eslint",
-    "lint:eslint": "eslint --quiet --report-unused-disable-directives .",
+    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false eslint --quiet --report-unused-disable-directives .",
+    "eslint": "ESLINT_USE_FLAT_CONFIG=false eslint",
     "lint:eslint:fix": "yarn lint:eslint --fix",
     "lint:prettier": "prettier --no-error-on-unmatched-pattern --check . '**/.env*' '**/*.env'",
     "lint:prettier:fix": "prettier --no-error-on-unmatched-pattern --write . '**/.env*' '**/*.env'",

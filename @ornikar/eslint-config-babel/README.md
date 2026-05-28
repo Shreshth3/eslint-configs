@@ -14,10 +14,4 @@ Also see:
 - [@ornikar/eslint-config-typescript-react](https://github.com/ornikar/eslint-configs/tree/master/%40ornikar/eslint-config-typescript-react)
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-babel`
-2. In your `eslint.config.js`:
-
-```js
-const babelConfig = require('@ornikar/eslint-config-babel');
-
-module.exports = [...babelConfig];
-```
+2. Add `"extends": "@ornikar/eslint-config-babel"` to your eslint config

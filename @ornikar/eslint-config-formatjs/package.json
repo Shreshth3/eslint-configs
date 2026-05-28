@@ -28,11 +28,9 @@
     }
   },
   "devDependencies": {
-    "@ornikar/eslint-config": "22.7.4",
-    "eslint": "9.39.4",
-    "prettier": "2.8.8"
+    "eslint": "9.39.4"
   },
   "scripts": {
-    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-formatjs"
+    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-formatjs"
   }
 }

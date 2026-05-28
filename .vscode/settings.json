@@ -32,7 +32,5 @@
 
   // eslint & prettier formatter
   "eslint.format.enable": false,
-  "chat.tools.terminal.autoApprove": {
-    "yarn test": true
-  }
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
 }

@@ -1,5 +1,5 @@
 'use strict';
 
-const ornikarTestsOverride = require('@ornikar/eslint-config/tests-override');
-
-module.exports = [...ornikarTestsOverride];
+module.exports = {
+  extends: ['@ornikar/eslint-config/tests-override'].map(require.resolve),
+};

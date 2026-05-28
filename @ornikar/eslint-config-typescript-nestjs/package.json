@@ -16,8 +16,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@ornikar/eslint-config": "22.7.4",
-    "@ornikar/eslint-config-typescript": "22.7.4",
+    "@ornikar/eslint-config-typescript": "22.7.3",
     "eslint-plugin-prefer-arrow-functions": "^3.1.4"
   },
   "peerDependencies": {
@@ -29,6 +28,6 @@
     "eslint": "9.39.4"
   },
   "scripts": {
-    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-typescript-nestjs"
+    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-typescript-nestjs"
   }
 }
