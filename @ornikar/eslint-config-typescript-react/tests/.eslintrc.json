@@ -2,7 +2,7 @@
   "root": true,
   "extends": ["../index.js"],
   "parserOptions": {
-    "project": true,
+    "projectService": true,
     "createDefaultProgram": true
   }
 }

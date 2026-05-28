@@ -26,12 +26,12 @@
   },
   "devDependencies": {
     "@types/react": "19.2.15",
-    "eslint": "8.57.1",
+    "eslint": "9.39.4",
     "react": "19.2.6",
     "type-fest": "4.41.0",
     "typescript": "5.9.3"
   },
   "scripts": {
-    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-typescript-react"
+    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-typescript-react"
   }
 }

@@ -1,13 +1,17 @@
 'use strict';
 
-const { RuleTester } = require('eslint');
+// eslint-disable-next-line import/no-unresolved -- missing main field
+const tseslint = require('typescript-eslint');
 const rule = require('./no-callback-render-in-navigator');
+const { RuleTester } = require('./test-utils/RuleTester');
 
 const ruleTester = new RuleTester({
-  parser: require.resolve('@typescript-eslint/parser'),
-  parserOptions: {
-    ecmaFeatures: {
-      jsx: true,
+  languageOptions: {
+    parser: tseslint.parser,
+    parserOptions: {
+      ecmaFeatures: {
+        jsx: true,
+      },
     },
   },
 });

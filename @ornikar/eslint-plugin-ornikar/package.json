@@ -28,7 +28,7 @@
     }
   },
   "scripts": {
-    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-plugin-ornikar"
+    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-plugin-ornikar"
   },
   "exports": {
     "./package.json": "./package.json",
@@ -40,9 +40,8 @@
     "ts-unused-exports": "^10.0.1"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "2.1.4",
     "@typescript-eslint/rule-tester": "8.55.0",
-    "eslint": "8.57.1",
+    "eslint": "9.39.4",
     "typescript": "5.9.3",
     "typescript-eslint": "8.55.0"
   },
