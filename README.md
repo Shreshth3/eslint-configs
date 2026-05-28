@@ -6,6 +6,8 @@
   eslint configs for ornikar
 </p>
 
+These configs target ESLint v9 [flat config](https://eslint.org/docs/latest/use/configure/configuration-files). Each package's default export is a flat-config array — require the subpath you need and spread it into your `eslint.config.js`. See each package's README for examples.
+
 <h1>Packages</h1>
 
 This repository is a monorepo that we manage using [Lerna](https://github.com/lerna/lerna).

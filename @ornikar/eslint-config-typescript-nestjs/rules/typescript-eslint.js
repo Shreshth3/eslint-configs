@@ -1,7 +1,9 @@
 'use strict';
 
-module.exports = {
-  rules: {
-    '@typescript-eslint/no-explicit-any': 'warn',
+module.exports = [
+  {
+    rules: {
+      '@typescript-eslint/no-explicit-any': 'warn',
+    },
   },
-};
+];

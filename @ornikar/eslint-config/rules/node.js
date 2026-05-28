@@ -1,38 +1,34 @@
 'use strict';
 
-module.exports = {
-  plugins: ['n'],
-  extends: ['plugin:n/recommended', require.resolve('./node-override')],
+const nPlugin = require('eslint-plugin-n');
+const nodeOverride = require('./node-override');
 
-  parserOptions: {
-    // top level await is introduced in ecmaVersion: 2022 but supported since node 14
-    ecmaVersion: 2022,
+module.exports = [
+  // `eslint-plugin-n`'s flat/recommended ships the Node globals and sourceType.
+  nPlugin.configs['flat/recommended'],
+  ...nodeOverride,
+  {
+    languageOptions: {
+      // top level await is introduced in ecmaVersion: 2022 but supported since node 14
+      ecmaVersion: 2022,
+    },
   },
-
-  env: {
-    browser: false,
-    node: true,
-    es6: true,
+  {
+    ...nPlugin.configs['flat/recommended-script'],
+    files: ['**/*.cjs'],
   },
-
-  overrides: [
-    {
-      files: ['*.cjs'],
-      extends: ['plugin:n/recommended-script', require.resolve('./node-override')],
+  ...nodeOverride.map((entry) => ({ ...entry, files: ['**/*.cjs'] })),
+  {
+    ...nPlugin.configs['flat/recommended-module'],
+    files: ['**/*.mjs'],
+    languageOptions: {
+      ...nPlugin.configs['flat/recommended-module'].languageOptions,
+      ecmaVersion: 2022,
     },
-    {
-      files: ['*.mjs'],
-      extends: ['plugin:n/recommended-module', require.resolve('./node-override')],
-      parserOptions: {
-        // top level await is introduced in ecmaVersion: 2022 but supported since node 14
-        ecmaVersion: 2022,
-      },
-    },
-    {
-      files: ['scripts/**'],
-      rules: {
-        'n/hashbang': 'off',
-      },
-    },
-  ],
-};
+  },
+  ...nodeOverride.map((entry) => ({ ...entry, files: ['**/*.mjs'] })),
+  {
+    files: ['**/scripts/**'],
+    rules: { 'n/hashbang': 'off' },
+  },
+];

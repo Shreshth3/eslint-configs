@@ -1,5 +1,6 @@
 'use strict';
 
-module.exports = {
-  extends: ['@ornikar/eslint-config/tests-override', './rules/react-testing-library-tests'].map(require.resolve),
-};
+const ornikarTestsOverride = require('@ornikar/eslint-config/tests-override');
+const reactTestingLibraryTests = require('./rules/react-testing-library-tests');
+
+module.exports = [...ornikarTestsOverride, ...reactTestingLibraryTests];

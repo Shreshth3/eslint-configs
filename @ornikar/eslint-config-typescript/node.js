@@ -1,10 +1,17 @@
 'use strict';
 
-module.exports = {
-  extends: ['@ornikar/eslint-config/node', './_shared', '@ornikar/eslint-config/rules/prettier'].map(require.resolve),
+const ornikarNodeConfig = require('@ornikar/eslint-config/node');
+const prettierConfig = require('@ornikar/eslint-config/rules/prettier');
+const sharedConfig = require('./_shared');
 
-  rules: {
-    // disable no-unsupported-features when using babel
-    'n/no-unsupported-features/es-syntax': 'off',
+module.exports = [
+  ...ornikarNodeConfig,
+  ...sharedConfig,
+  ...prettierConfig,
+  {
+    rules: {
+      // disable no-unsupported-features when using babel
+      'n/no-unsupported-features/es-syntax': 'off',
+    },
   },
-};
+];

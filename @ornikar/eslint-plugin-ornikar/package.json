@@ -20,6 +20,7 @@
   },
   "peerDependencies": {
     "eslint": "^8.57.1 || ^9.0.0",
+    "prettier": "^2.2.1",
     "typescript": ">=5.2.2"
   },
   "peerDependenciesMeta": {
@@ -28,13 +29,14 @@
     }
   },
   "scripts": {
-    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-plugin-ornikar"
+    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-plugin-ornikar"
   },
   "exports": {
     "./package.json": "./package.json",
     ".": "./index.js"
   },
   "dependencies": {
+    "@ornikar/eslint-config": "22.7.3",
     "@typescript-eslint/utils": "8.55.0",
     "eslint-plugin-react": "^7.33.2",
     "ts-unused-exports": "^10.0.1"
