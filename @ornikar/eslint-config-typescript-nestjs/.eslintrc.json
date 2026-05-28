@@ -1,7 +1,4 @@
 {
   "root": true,
-  "extends": ["@ornikar/eslint-config/node"],
-  "parserOptions": {
-    "projectService": true
-  }
+  "extends": ["@ornikar/eslint-config/node"]
 }

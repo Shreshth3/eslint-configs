@@ -2,6 +2,6 @@
   "root": true,
   "extends": ["../index.js"],
   "parserOptions": {
-    "projectService": true
+    "project": true
   }
 }

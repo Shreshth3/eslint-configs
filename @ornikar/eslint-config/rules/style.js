@@ -18,8 +18,6 @@ module.exports = {
       {
         vars: 'all',
         args: 'none', // changed after-used to none
-        // ESLint 9 changed the default from 'none' to 'all'; restore the v8 behaviour.
-        caughtErrors: 'none',
         ignoreRestSiblings: true,
       },
     ],

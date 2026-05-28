@@ -33,10 +33,10 @@
     "prettier": "^2.2.1"
   },
   "devDependencies": {
-    "eslint": "9.39.4",
+    "eslint": "8.57.1",
     "prettier": "2.8.8"
   },
   "scripts": {
-    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config"
+    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config"
   }
 }

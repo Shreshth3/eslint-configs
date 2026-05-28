@@ -64,5 +64,5 @@
 
 /*
  * We should really make this code better.
- * TODO [https://ornikar.atlassian.net/browse/DR-123]: This works
+ * TODO [http://ornikar.atlassian.net/browse/DR-123]: This works
  */

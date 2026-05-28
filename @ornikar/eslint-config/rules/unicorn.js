@@ -113,12 +113,7 @@ const formTree = shallow(tree.find(x => FormWithApiCall(x)).prop('children')());
       {
         allowWarningComments: false,
         ignoreDatesOnPullRequests: true,
-        ignore: [
-          /(\[https:\/\/ornikar.atlassian.net\/browse\/[A-Z]+-\d+])/i, // JIRA issue format (ex: https://ornikar.atlassian.net/browse/DR-123)
-          // TODO [eslint-plugin-unicorn>=64]: remove both lines. This is a known bug where Unicorn flags lowercase and every other todo as errors (https://github.com/sindresorhus/eslint-plugin-unicorn/pull/2828).
-          /^\s*eslint-(?:disable|enable)/,
-          /github\.com\/sindresorhus\/eslint-plugin-unicorn/,
-        ],
+        ignore: [/(\[https:\/\/ornikar.atlassian.net\/browse\/[A-Z]+-\d+])/i], // JIRA issue format (ex: https://ornikar.atlassian.net/browse/DR-123)
         date: '9999-12-31', // invalidates all expiring dates <9999-12-31
       },
     ],

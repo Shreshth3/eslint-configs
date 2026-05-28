@@ -1,17 +1,13 @@
 'use strict';
 
-// eslint-disable-next-line import/no-unresolved -- missing main field
-const tseslint = require('typescript-eslint');
+const { RuleTester } = require('eslint');
 const rule = require('./no-unsafe-callback-passthrough');
-const { RuleTester } = require('./test-utils/RuleTester');
 
 const ruleTester = new RuleTester({
-  languageOptions: {
-    parser: tseslint.parser,
-    parserOptions: {
-      ecmaFeatures: {
-        jsx: true,
-      },
+  parser: require.resolve('@typescript-eslint/parser'),
+  parserOptions: {
+    ecmaFeatures: {
+      jsx: true,
     },
   },
 });
@@ -178,18 +174,6 @@ ruleTester.run('no-unsafe-callback-passthrough', rule, {
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onPress', componentName: 'Pressable' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onPress' },
-              output: `
-        type Props = { onPress: () => void }
-        function Comp({ onPress }: Props) {
-          return <Pressable onPress={() => onPress()} />;
-        }
-      `,
-            },
-          ],
         },
       ],
     },
@@ -206,19 +190,6 @@ ruleTester.run('no-unsafe-callback-passthrough', rule, {
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onPress', componentName: 'ListItem' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onPress' },
-              output: `
-        interface Base { onPress: () => void }
-        type Props = Base & { label: string }
-        function Comp({ onPress }: Props) {
-          return <ListItem onPress={() => onPress()} />;
-        }
-      `,
-            },
-          ],
         },
       ],
     },
@@ -233,17 +204,6 @@ ruleTester.run('no-unsafe-callback-passthrough', rule, {
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onPress', componentName: 'Button' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onPress' },
-              output: `
-        function Comp({ onPress }: { onPress: () => void }) {
-          return <Button onPress={() => onPress()} />;
-        }
-      `,
-            },
-          ],
         },
       ],
     },
@@ -264,44 +224,10 @@ ruleTester.run('no-unsafe-callback-passthrough', rule, {
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onClose', componentName: 'Modal' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onClose' },
-              output: `
-        interface Props { onClose: () => void; onRefresh: () => void }
-        function Comp({ onClose, onRefresh }: Props) {
-          return (
-            <>
-              <Modal onClose={() => onClose()} />
-              <List onRefresh={onRefresh} />
-            </>
-          );
-        }
-      `,
-            },
-          ],
         },
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onRefresh', componentName: 'List' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onRefresh' },
-              output: `
-        interface Props { onClose: () => void; onRefresh: () => void }
-        function Comp({ onClose, onRefresh }: Props) {
-          return (
-            <>
-              <Modal onClose={onClose} />
-              <List onRefresh={() => onRefresh()} />
-            </>
-          );
-        }
-      `,
-            },
-          ],
         },
       ],
     },
@@ -317,18 +243,6 @@ ruleTester.run('no-unsafe-callback-passthrough', rule, {
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onPress', componentName: 'Actions.Button' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onPress' },
-              output: `
-        interface Props { onPress: () => void }
-        function Comp({ onPress }: Props) {
-          return <Actions.Button onPress={() => onPress()} />;
-        }
-      `,
-            },
-          ],
         },
       ],
     },
@@ -371,18 +285,6 @@ ruleTester.run('no-unsafe-callback-passthrough', rule, {
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onPress', componentName: 'Button' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onPress' },
-              output: `
-        interface Props { onPress: () => Promise<void> }
-        function Comp({ onPress }: Props) {
-          return <Button onPress={() => onPress()} />;
-        }
-      `,
-            },
-          ],
         },
       ],
     },
@@ -398,18 +300,6 @@ ruleTester.run('no-unsafe-callback-passthrough', rule, {
         {
           messageId: 'unsafePassthrough',
           data: { propName: 'onClick', componentName: 'div' },
-          suggestions: [
-            {
-              messageId: 'wrapInArrow',
-              data: { identifierText: 'onClick' },
-              output: `
-        interface Props { onClick: () => void }
-        function Comp({ onClick }: Props) {
-          return <div onClick={() => onClick()} />;
-        }
-      `,
-            },
-          ],
         },
       ],
     },

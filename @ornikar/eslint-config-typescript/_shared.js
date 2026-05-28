@@ -8,6 +8,6 @@ module.exports = {
     './rules/typescript-eslint-replace-eslint',
   ].map(require.resolve),
   parserOptions: {
-    projectService: true,
+    project: './tsconfig.json',
   },
 };

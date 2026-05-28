@@ -16,11 +16,11 @@
     "access": "public"
   },
   "dependencies": {
-    "eslint-plugin-formatjs": "^5.0.0"
+    "eslint-plugin-formatjs": "^4.0.0"
   },
   "peerDependencies": {
-    "eslint": "^9.23.0",
-    "eslint-plugin-formatjs": "^5.0.0"
+    "eslint": "^8.57.1 || ^9.0.0",
+    "eslint-plugin-formatjs": "^4.0.0"
   },
   "peerDependenciesMeta": {
     "eslint-plugin-formatjs": {
@@ -28,9 +28,9 @@
     }
   },
   "devDependencies": {
-    "eslint": "9.39.4"
+    "eslint": "8.57.1"
   },
   "scripts": {
-    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-formatjs"
+    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-formatjs"
   }
 }
