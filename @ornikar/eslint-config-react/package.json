@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-react",
-  "version": "22.7.3",
+  "version": "22.7.4",
   "description": "eslint react config files",
   "repository": {
     "directory": "@ornikar/eslint-config-react",
@@ -17,8 +17,8 @@
   },
   "dependencies": {
     "@eslint/eslintrc": "^3.3.5",
-    "@ornikar/eslint-config": "22.7.3",
-    "@ornikar/eslint-config-babel": "22.7.3",
+    "@ornikar/eslint-config": "22.7.4",
+    "@ornikar/eslint-config-babel": "22.7.4",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",

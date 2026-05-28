@@ -1262,11 +1262,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ornikar/eslint-config-babel@npm:22.7.3, @ornikar/eslint-config-babel@workspace:@ornikar/eslint-config-babel":
+"@ornikar/eslint-config-babel@npm:22.7.4, @ornikar/eslint-config-babel@workspace:@ornikar/eslint-config-babel":
   version: 0.0.0-use.local
   resolution: "@ornikar/eslint-config-babel@workspace:@ornikar/eslint-config-babel"
   dependencies:
-    "@ornikar/eslint-config": "npm:22.7.3"
+    "@ornikar/eslint-config": "npm:22.7.4"
     eslint: "npm:9.39.4"
     eslint-config-airbnb-base: "npm:^15.0.0"
     eslint-plugin-babel: "npm:^5.3.0"
@@ -1282,7 +1282,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ornikar/eslint-config-formatjs@workspace:@ornikar/eslint-config-formatjs"
   dependencies:
-    "@ornikar/eslint-config": "npm:22.7.3"
+    "@ornikar/eslint-config": "npm:22.7.4"
     eslint: "npm:9.39.4"
     eslint-plugin-formatjs: "npm:^5.0.0"
     prettier: "npm:2.8.8"
@@ -1295,13 +1295,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@ornikar/eslint-config-react@npm:22.7.3, @ornikar/eslint-config-react@workspace:@ornikar/eslint-config-react":
+"@ornikar/eslint-config-react@npm:22.7.4, @ornikar/eslint-config-react@workspace:@ornikar/eslint-config-react":
   version: 0.0.0-use.local
   resolution: "@ornikar/eslint-config-react@workspace:@ornikar/eslint-config-react"
   dependencies:
     "@eslint/eslintrc": "npm:^3.3.5"
-    "@ornikar/eslint-config": "npm:22.7.3"
-    "@ornikar/eslint-config-babel": "npm:22.7.3"
+    "@ornikar/eslint-config": "npm:22.7.4"
+    "@ornikar/eslint-config-babel": "npm:22.7.4"
     eslint: "npm:9.39.4"
     eslint-config-airbnb: "npm:^19.0.4"
     eslint-plugin-import: "npm:2.32.0"
@@ -1321,8 +1321,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ornikar/eslint-config-typescript-nestjs@workspace:@ornikar/eslint-config-typescript-nestjs"
   dependencies:
-    "@ornikar/eslint-config": "npm:22.7.3"
-    "@ornikar/eslint-config-typescript": "npm:22.7.3"
+    "@ornikar/eslint-config": "npm:22.7.4"
+    "@ornikar/eslint-config-typescript": "npm:22.7.4"
     eslint: "npm:9.39.4"
     eslint-plugin-prefer-arrow-functions: "npm:^3.1.4"
   peerDependencies:
@@ -1337,9 +1337,9 @@ __metadata:
   resolution: "@ornikar/eslint-config-typescript-react@workspace:@ornikar/eslint-config-typescript-react"
   dependencies:
     "@eslint/eslintrc": "npm:^3.3.5"
-    "@ornikar/eslint-config": "npm:22.7.3"
-    "@ornikar/eslint-config-react": "npm:22.7.3"
-    "@ornikar/eslint-config-typescript": "npm:22.7.3"
+    "@ornikar/eslint-config": "npm:22.7.4"
+    "@ornikar/eslint-config-react": "npm:22.7.4"
+    "@ornikar/eslint-config-typescript": "npm:22.7.4"
     "@types/react": "npm:19.2.15"
     eslint: "npm:9.39.4"
     react: "npm:19.2.6"
@@ -1352,11 +1352,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@ornikar/eslint-config-typescript@npm:22.7.3, @ornikar/eslint-config-typescript@workspace:@ornikar/eslint-config-typescript":
+"@ornikar/eslint-config-typescript@npm:22.7.4, @ornikar/eslint-config-typescript@workspace:@ornikar/eslint-config-typescript":
   version: 0.0.0-use.local
   resolution: "@ornikar/eslint-config-typescript@workspace:@ornikar/eslint-config-typescript"
   dependencies:
-    "@ornikar/eslint-config": "npm:22.7.3"
+    "@ornikar/eslint-config": "npm:22.7.4"
     "@typescript-eslint/eslint-plugin": "npm:8.55.0"
     "@typescript-eslint/parser": "npm:8.55.0"
     eslint: "npm:9.39.4"
@@ -1372,12 +1372,12 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@ornikar/eslint-config@npm:22.7.3, @ornikar/eslint-config@workspace:@ornikar/eslint-config":
+"@ornikar/eslint-config@npm:22.7.4, @ornikar/eslint-config@workspace:@ornikar/eslint-config":
   version: 0.0.0-use.local
   resolution: "@ornikar/eslint-config@workspace:@ornikar/eslint-config"
   dependencies:
     "@eslint/eslintrc": "npm:^3.3.5"
-    "@ornikar/eslint-plugin-ornikar": "npm:22.7.3"
+    "@ornikar/eslint-plugin-ornikar": "npm:22.7.4"
     eslint: "npm:9.39.4"
     eslint-config-airbnb-base: "npm:^15.0.0"
     eslint-config-prettier: "npm:^10.0.0"
@@ -1416,11 +1416,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@ornikar/eslint-plugin-ornikar@npm:22.7.3, @ornikar/eslint-plugin-ornikar@workspace:@ornikar/eslint-plugin-ornikar":
+"@ornikar/eslint-plugin-ornikar@npm:22.7.4, @ornikar/eslint-plugin-ornikar@workspace:@ornikar/eslint-plugin-ornikar":
   version: 0.0.0-use.local
   resolution: "@ornikar/eslint-plugin-ornikar@workspace:@ornikar/eslint-plugin-ornikar"
   dependencies:
-    "@ornikar/eslint-config": "npm:22.7.3"
+    "@ornikar/eslint-config": "npm:22.7.4"
     "@typescript-eslint/rule-tester": "npm:8.55.0"
     "@typescript-eslint/utils": "npm:8.55.0"
     eslint: "npm:9.39.4"

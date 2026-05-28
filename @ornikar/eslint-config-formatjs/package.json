@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-formatjs",
-  "version": "22.7.3",
+  "version": "22.7.4",
   "description": "eslint formatjs config files",
   "repository": {
     "directory": "@ornikar/eslint-config-formatjs",
@@ -28,7 +28,7 @@
     }
   },
   "devDependencies": {
-    "@ornikar/eslint-config": "22.7.3",
+    "@ornikar/eslint-config": "22.7.4",
     "eslint": "9.39.4",
     "prettier": "2.8.8"
   },
