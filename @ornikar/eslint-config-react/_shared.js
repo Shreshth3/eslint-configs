@@ -1,17 +1,23 @@
 'use strict';
 
-module.exports = {
-  extends: ['./rules/react', './rules/react-testing-library-base', './rules/security'].map(require.resolve),
+const reactRules = require('./rules/react');
+const reactTestingLibraryBase = require('./rules/react-testing-library-base');
+const securityRules = require('./rules/security');
 
-  settings: {
-    'import/resolver': {
-      node: {
-        extensions: ['.js'],
+module.exports = [
+  ...reactRules,
+  ...reactTestingLibraryBase,
+  ...securityRules,
+  {
+    settings: {
+      'import/resolver': {
+        node: {
+          extensions: ['.js'],
+        },
       },
     },
+    rules: {
+      'react/jsx-filename-extension': ['error', { extensions: ['js'] }],
+    },
   },
-
-  rules: {
-    'react/jsx-filename-extension': ['error', { extensions: ['js'] }],
-  },
-};
+];

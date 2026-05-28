@@ -14,14 +14,33 @@ Also see:
 # isomorphic or browser
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-typescript`
-2. Add `"extends": ["@ornikar/eslint-config-typescript"]` to your eslint config
+2. In your `eslint.config.js`:
+
+```js
+const tsConfig = require('@ornikar/eslint-config-typescript');
+
+module.exports = [...tsConfig];
+```
 
 # node
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-typescript`
-2. Add `"extends": ["@ornikar/eslint-config-typescript/node"]` to your eslint config
+2. In your `eslint.config.js`:
+
+```js
+const tsNode = require('@ornikar/eslint-config-typescript/node');
+
+module.exports = [...tsNode];
+```
 
 # with graphql
 
 1. `npm install --save-dev eslint @ornikar/eslint-config-typescript`
-2. Add `"extends": ["@ornikar/eslint-config-typescript","@ornikar/eslint-config-typescript/graphql"]` to your eslint config
+2. In your `eslint.config.js`:
+
+```js
+const tsConfig = require('@ornikar/eslint-config-typescript');
+const tsGraphql = require('@ornikar/eslint-config-typescript/graphql');
+
+module.exports = [...tsConfig, ...tsGraphql];
+```

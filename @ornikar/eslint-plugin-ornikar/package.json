@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-plugin-ornikar",
-  "version": "22.7.2",
+  "version": "22.7.4",
   "description": "eslint plugin for ornikar",
   "repository": {
     "directory": "@ornikar/eslint-plugin-ornikar",
@@ -20,6 +20,7 @@
   },
   "peerDependencies": {
     "eslint": "^8.57.1 || ^9.0.0",
+    "prettier": "^2.2.1",
     "typescript": ">=5.2.2"
   },
   "peerDependenciesMeta": {
@@ -35,14 +36,14 @@
     ".": "./index.js"
   },
   "dependencies": {
+    "@ornikar/eslint-config": "22.7.4",
     "@typescript-eslint/utils": "8.55.0",
     "eslint-plugin-react": "^7.33.2",
     "ts-unused-exports": "^10.0.1"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "2.1.4",
     "@typescript-eslint/rule-tester": "8.55.0",
-    "eslint": "8.57.1",
+    "eslint": "9.39.4",
     "typescript": "5.9.3",
     "typescript-eslint": "8.55.0"
   },

@@ -10,11 +10,13 @@
     "unwantedRecommendations": []
   },
   "settings": {
+    "chat.tools.terminal.autoApprove": {
+      "yarn test": true
+    },
     "editor.codeActionsOnSave": {
       "source.fixAll.eslint": "explicit",
       "source.organizeImports": "never"
     },
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": true,
     "eslint.codeActionsOnSave.mode": "all",
     "eslint.format.enable": false,

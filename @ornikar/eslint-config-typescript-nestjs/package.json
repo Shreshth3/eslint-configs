@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-typescript-nestjs",
-  "version": "22.7.2",
+  "version": "22.7.4",
   "description": "eslint typescript nestjs config files",
   "repository": {
     "directory": "@ornikar/eslint-config-typescript-nestjs",
@@ -16,7 +16,8 @@
     "access": "public"
   },
   "dependencies": {
-    "@ornikar/eslint-config-typescript": "22.7.2",
+    "@ornikar/eslint-config": "22.7.4",
+    "@ornikar/eslint-config-typescript": "22.7.4",
     "eslint-plugin-prefer-arrow-functions": "^3.1.4"
   },
   "peerDependencies": {
@@ -25,7 +26,7 @@
     "typescript": ">=4.8.4 <6.0.0"
   },
   "devDependencies": {
-    "eslint": "8.57.1"
+    "eslint": "9.39.4"
   },
   "scripts": {
     "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-typescript-nestjs"

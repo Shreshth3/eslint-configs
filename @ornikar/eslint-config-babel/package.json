@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-babel",
-  "version": "22.7.2",
+  "version": "22.7.4",
   "description": "eslint babel config files",
   "repository": {
     "directory": "@ornikar/eslint-config-babel",
@@ -16,7 +16,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@ornikar/eslint-config": "22.7.2",
+    "@ornikar/eslint-config": "22.7.4",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-babel": "^5.3.0",
     "eslint-plugin-import": "^2.25.4",
@@ -27,7 +27,7 @@
     "prettier": "^2.2.1"
   },
   "devDependencies": {
-    "eslint": "8.57.1"
+    "eslint": "9.39.4"
   },
   "scripts": {
     "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config-babel"
