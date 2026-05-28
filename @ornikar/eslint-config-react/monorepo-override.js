@@ -1,5 +1,5 @@
 'use strict';
 
-const monorepoOverride = require('./rules/react-testing-library-base-monorepo-override');
-
-module.exports = [...monorepoOverride];
+module.exports = {
+  extends: ['./rules/react-testing-library-base-monorepo-override'].map(require.resolve),
+};

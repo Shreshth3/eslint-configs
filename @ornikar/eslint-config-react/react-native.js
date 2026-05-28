@@ -1,6 +1,5 @@
 'use strict';
 
-const reactNativeRules = require('./rules/react-native');
-const indexConfig = require('.');
-
-module.exports = [...indexConfig, ...reactNativeRules];
+module.exports = {
+  extends: ['.', './rules/react-native'].map(require.resolve),
+};

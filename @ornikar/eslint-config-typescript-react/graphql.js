@@ -1,5 +1,5 @@
 'use strict';
 
-const ornikarGraphqlConfig = require('@ornikar/eslint-config/graphql');
-
-module.exports = [...ornikarGraphqlConfig];
+module.exports = {
+  extends: ['@ornikar/eslint-config/graphql'].map(require.resolve),
+};

@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-typescript",
-  "version": "22.7.4",
+  "version": "22.7.2",
   "description": "eslint typescript config files",
   "repository": {
     "directory": "@ornikar/eslint-config-typescript",
@@ -16,7 +16,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@ornikar/eslint-config": "22.7.4",
+    "@ornikar/eslint-config": "22.7.2",
     "@typescript-eslint/eslint-plugin": "8.55.0",
     "@typescript-eslint/parser": "8.55.0",
     "eslint-config-airbnb-base": "^15.0.0",
@@ -29,7 +29,7 @@
     "typescript": ">=4.8.4 <6.0.0"
   },
   "devDependencies": {
-    "eslint": "9.39.4",
+    "eslint": "8.57.1",
     "type-fest": "4.41.0",
     "typescript": "5.9.3"
   },

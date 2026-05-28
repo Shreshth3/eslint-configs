@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-typescript-react",
-  "version": "22.7.4",
+  "version": "22.7.2",
   "description": "eslint typescript react config files",
   "repository": {
     "directory": "@ornikar/eslint-config-typescript-react",
@@ -16,10 +16,8 @@
     "access": "public"
   },
   "dependencies": {
-    "@eslint/eslintrc": "^3.3.5",
-    "@ornikar/eslint-config": "22.7.4",
-    "@ornikar/eslint-config-react": "22.7.4",
-    "@ornikar/eslint-config-typescript": "22.7.4"
+    "@ornikar/eslint-config-react": "22.7.2",
+    "@ornikar/eslint-config-typescript": "22.7.2"
   },
   "peerDependencies": {
     "eslint": "^8.57.1 || ^9.0.0",
@@ -28,7 +26,7 @@
   },
   "devDependencies": {
     "@types/react": "19.2.15",
-    "eslint": "9.39.4",
+    "eslint": "8.57.1",
     "react": "19.2.6",
     "type-fest": "4.41.0",
     "typescript": "5.9.3"

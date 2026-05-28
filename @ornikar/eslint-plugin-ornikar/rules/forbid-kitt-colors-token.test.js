@@ -1,17 +1,15 @@
 'use strict';
 
+const { RuleTester } = require('eslint');
 const rule = require('./forbid-kitt-colors-token');
-const { RuleTester } = require('./test-utils/RuleTester');
 
-const ruleTester = new RuleTester({
-  languageOptions: {
-    parserOptions: {
-      ecmaFeatures: {
-        jsx: true,
-      },
-    },
+const parserOptions = {
+  ecmaFeatures: {
+    jsx: true,
   },
-});
+};
+
+const ruleTester = new RuleTester({ parserOptions });
 
 ruleTester.run('forbid-kitt-colors-token', rule, {
   valid: [

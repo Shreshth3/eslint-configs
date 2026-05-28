@@ -10,10 +10,4 @@ Also see:
 # NestJS
 
 1. `yarn add -D eslint @ornikar/eslint-config-typescript-nestjs`
-2. In your `eslint.config.js`:
-
-```js
-const nestjsConfig = require('@ornikar/eslint-config-typescript-nestjs');
-
-module.exports = [...nestjsConfig];
-```
+2. Add `"extends": ["@ornikar/eslint-config-typescript-nestjs"]` to your eslint config
