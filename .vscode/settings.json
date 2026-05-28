@@ -23,6 +23,7 @@
   // eslint config
   "eslint.workingDirectories": ["."],
   "eslint.useESLintClass": true,
+  "eslint.useFlatConfig": false,
   "eslint.options": {
     "resolvePluginsRelativeTo": ".",
     "reportUnusedDisableDirectives": "error"
