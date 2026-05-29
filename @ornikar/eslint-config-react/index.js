@@ -1,17 +1,11 @@
 'use strict';
 
-const { FlatCompat } = require('@eslint/eslintrc');
+// airbnb-extended bundles base + react + jsx-a11y into `configs.react.recommended`;
+// `@ornikar/eslint-config/airbnb` exposes the individual react and jsx-a11y layers
+// (base flows in via babelConfig) with airbnb's language-option overrides stripped.
+const { reactConfig, reactA11yConfig, reactHooks } = require('@ornikar/eslint-config/airbnb');
 const prettierConfig = require('@ornikar/eslint-config/rules/prettier');
 const babelConfig = require('@ornikar/eslint-config-babel');
 const sharedConfig = require('./_shared');
 
-const compat = new FlatCompat({ baseDirectory: __dirname });
-
-module.exports = [
-  ...babelConfig,
-  ...compat.extends('eslint-config-airbnb/rules/react'),
-  ...compat.extends('eslint-config-airbnb/rules/react-a11y'),
-  ...compat.extends('eslint-config-airbnb/hooks'),
-  ...sharedConfig,
-  ...prettierConfig,
-];
+module.exports = [...babelConfig, reactConfig, reactA11yConfig, ...reactHooks, ...sharedConfig, ...prettierConfig];
