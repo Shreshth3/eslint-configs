@@ -3,20 +3,19 @@
   "reviewers": ["team:core-edu-frontend"],
   "packageRules": [
     {
-      "matchPackagePatterns": ["^eslint-"],
-      "matchPackageNames": ["eslint", "typescript", "ts-unused-exports"],
+      "matchPackageNames": ["eslint", "typescript", "ts-unused-exports", "/^eslint-/"],
       "matchUpdateTypes": ["patch", "minor", "major"],
-      "masterIssue": false,
+      "dependencyDashboard": false,
       "schedule": ["at any time"],
-      "reviewers": ["team:frontend-wg-foundations"]
+      "reviewers": ["team:core-edu-frontend"]
     },
     {
-      "matchPackagePatterns": ["^@typescript-eslint/"],
-      "matchSourceUrlPrefixes": ["https://github.com/typescript-eslint/typescript-eslint"],
       "matchUpdateTypes": ["patch", "minor", "major"],
-      "masterIssue": false,
+      "dependencyDashboard": false,
       "schedule": ["at any time"],
-      "reviewers": ["team:frontend-wg-foundations"]
+      "reviewers": ["team:core-edu-frontend"],
+      "matchPackageNames": ["/^@typescript-eslint//"],
+      "matchSourceUrls": ["https://github.com/typescript-eslint/typescript-eslint{/,}**"]
     }
   ]
 }
