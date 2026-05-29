@@ -19,7 +19,7 @@
     "eslint-plugin-formatjs": "^5.0.0"
   },
   "peerDependencies": {
-    "eslint": "^9.23.0",
+    "eslint": "^9.23.0 || ^10.0.0",
     "eslint-plugin-formatjs": "^5.0.0"
   },
   "peerDependenciesMeta": {
@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@ornikar/eslint-config": "24.0.0",
-    "eslint": "9.39.4",
+    "eslint": "10.4.0",
     "prettier": "2.8.8"
   },
   "scripts": {
