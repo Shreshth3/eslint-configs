@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-typescript-react",
-  "version": "23.0.0",
+  "version": "24.0.0",
   "description": "eslint typescript react config files",
   "repository": {
     "directory": "@ornikar/eslint-config-typescript-react",
@@ -17,9 +17,9 @@
   },
   "dependencies": {
     "@eslint/eslintrc": "^3.3.5",
-    "@ornikar/eslint-config": "23.0.0",
-    "@ornikar/eslint-config-react": "23.0.0",
-    "@ornikar/eslint-config-typescript": "23.0.0"
+    "@ornikar/eslint-config": "24.0.0",
+    "@ornikar/eslint-config-react": "24.0.0",
+    "@ornikar/eslint-config-typescript": "24.0.0"
   },
   "peerDependencies": {
     "eslint": "^8.57.1 || ^9.0.0",

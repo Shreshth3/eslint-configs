@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [24.0.0](https://github.com/ornikar/eslint-configs/compare/v23.0.0...v24.0.0) (2026-05-29)
+
+### ⚠ BREAKING CHANGES
+
+* ESLint flat-config migration [OSE-20589] (#825)
+
+### Features
+
+* ESLint flat-config migration [OSE-20589] ([#825](https://github.com/ornikar/eslint-configs/issues/825)) ([3de4da8](https://github.com/ornikar/eslint-configs/commit/3de4da86c6c03023c610a8fbb10d47a22e210c35))
+
 ## [23.0.0](https://github.com/ornikar/eslint-configs/compare/v22.7.4...v23.0.0) (2026-05-29)
 
 ### ⚠ BREAKING CHANGES

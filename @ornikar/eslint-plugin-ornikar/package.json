@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-plugin-ornikar",
-  "version": "23.0.0",
+  "version": "24.0.0",
   "description": "eslint plugin for ornikar",
   "repository": {
     "directory": "@ornikar/eslint-plugin-ornikar",
@@ -36,7 +36,7 @@
     ".": "./index.js"
   },
   "dependencies": {
-    "@ornikar/eslint-config": "23.0.0",
+    "@ornikar/eslint-config": "24.0.0",
     "@typescript-eslint/utils": "8.55.0",
     "eslint-plugin-react": "^7.33.2",
     "ts-unused-exports": "^10.0.1"

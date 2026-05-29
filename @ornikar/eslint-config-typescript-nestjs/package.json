@@ -1,6 +1,6 @@
 {
   "name": "@ornikar/eslint-config-typescript-nestjs",
-  "version": "23.0.0",
+  "version": "24.0.0",
   "description": "eslint typescript nestjs config files",
   "repository": {
     "directory": "@ornikar/eslint-config-typescript-nestjs",
@@ -16,8 +16,8 @@
     "access": "public"
   },
   "dependencies": {
-    "@ornikar/eslint-config": "23.0.0",
-    "@ornikar/eslint-config-typescript": "23.0.0",
+    "@ornikar/eslint-config": "24.0.0",
+    "@ornikar/eslint-config-typescript": "24.0.0",
     "eslint-plugin-prefer-arrow-functions": "^3.1.4"
   },
   "peerDependencies": {
