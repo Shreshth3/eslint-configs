@@ -1,10 +1,13 @@
 'use strict';
 
-module.exports = {
-  plugins: ['prefer-class-properties'],
+const preferClassPropertiesPlugin = require('eslint-plugin-prefer-class-properties');
 
-  rules: {
-    // https://www.npmjs.com/package/eslint-plugin-prefer-class-properties
-    'prefer-class-properties/prefer-class-properties': 'error',
+module.exports = [
+  {
+    plugins: { 'prefer-class-properties': preferClassPropertiesPlugin },
+    rules: {
+      // https://www.npmjs.com/package/eslint-plugin-prefer-class-properties
+      'prefer-class-properties/prefer-class-properties': 'error',
+    },
   },
-};
+];

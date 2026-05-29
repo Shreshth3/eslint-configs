@@ -1,8 +1,0 @@
-{
-  "root": true,
-  "extends": ["../index.js"],
-  "parserOptions": {
-    "projectService": true,
-    "createDefaultProgram": true
-  }
-}

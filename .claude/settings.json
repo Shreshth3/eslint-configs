@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": ["Skill(common-plugin:*)", "Skill(edu-frontend-plugin:*)"]
+  },
+  "enabledPlugins": {
+    "edu-frontend-plugin@ornikar-plugins": true,
+    "common-plugin@ornikar-plugins": true
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash -c '[ \"$CLAUDE_CODE_REMOTE\" = \"true\" ] && yarn install || true'",
+            "statusMessage": "Installing dependencies with yarn..."
+          }
+        ]
+      }
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "company-tools": {
+      "source": {
+        "source": "github",
+        "repo": "ornikar/skills"
+      }
+    }
+  }
+}

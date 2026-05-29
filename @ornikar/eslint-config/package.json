@@ -16,6 +16,7 @@
     "access": "public"
   },
   "dependencies": {
+    "@eslint/eslintrc": "^3.3.5",
     "@ornikar/eslint-plugin-ornikar": "23.0.0",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-config-prettier": "^10.0.0",
@@ -37,6 +38,6 @@
     "prettier": "2.8.8"
   },
   "scripts": {
-    "lint:eslint": "ESLINT_USE_FLAT_CONFIG=false yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config"
+    "lint:eslint": "yarn ../.. eslint --report-unused-disable-directives --quiet @ornikar/eslint-config"
   }
 }
