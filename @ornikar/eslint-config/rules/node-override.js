@@ -1,7 +1,5 @@
 'use strict';
 
-const airbnbStyleRules = require('eslint-config-airbnb-base/rules/style');
-
 module.exports = [
   {
     rules: {
@@ -21,11 +19,22 @@ module.exports = [
       'n/no-process-exit': 'off',
 
       // Allow for-of, now supported by node 6
+      // Frozen copy of airbnb-base@15 `style` rule `no-restricted-syntax`, minus `ForOfStatement`.
       'no-restricted-syntax': [
         'error',
-        ...airbnbStyleRules.rules['no-restricted-syntax']
-          .slice(1)
-          .filter(({ selector }) => selector !== 'ForOfStatement'),
+        {
+          selector: 'ForInStatement',
+          message:
+            'for..in loops iterate over the entire prototype chain, which is virtually never what you want. Use Object.{keys,values,entries}, and iterate over the resulting array.',
+        },
+        {
+          selector: 'LabeledStatement',
+          message: 'Labels are a form of GOTO; using them makes code confusing and hard to maintain and understand.',
+        },
+        {
+          selector: 'WithStatement',
+          message: '`with` is disallowed in strict mode because it makes code impossible to predict and optimize.',
+        },
       ],
 
       'unicorn/prefer-at': 'error',
