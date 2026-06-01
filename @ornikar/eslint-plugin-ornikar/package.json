@@ -37,15 +37,15 @@
   },
   "dependencies": {
     "@ornikar/eslint-config": "24.0.0",
-    "@typescript-eslint/utils": "8.55.0",
+    "@typescript-eslint/utils": "8.60.0",
     "eslint-plugin-react": "^7.33.2",
     "ts-unused-exports": "^10.0.1"
   },
   "devDependencies": {
-    "@typescript-eslint/rule-tester": "8.55.0",
+    "@typescript-eslint/rule-tester": "8.60.0",
     "eslint": "10.4.0",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.55.0"
+    "typescript-eslint": "8.60.0"
   },
   "engines": {
     "node": ">=22.22.0"
